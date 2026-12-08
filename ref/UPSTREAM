@@ -1,0 +1,4 @@
+Copied unmodified from https://github.com/pq-crystals/kyber (ref/) at commit 3edd5af5991927164edd4aacebfcbee00b8064e7
+One test-only change: indcpa.c gains a CT_DECLASSIFY annotation (a no-op
+unless compiled with -DCT_TESTING) so the Valgrind constant-time check can
+treat the public matrix seed rho as public.
